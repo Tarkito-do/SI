@@ -1,0 +1,513 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Cultura a Mano - Red de Centros Culturales de Lima. Exposiciones, presentaciones y formación artística." />
+  <title>Cultura a Mano | Red de Centros Culturales de Lima</title>
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <!-- Enlace de salto para accesibilidad por teclado (WCAG 2.4.1) -->
+  <a href="#main-content" class="skip-link">Saltar al contenido principal</a>
+
+  <!-- Encabezado y Navegación Principal -->
+  <header class="site-header" role="banner">
+    <div class="container header-inner">
+      <a href="#inicio" class="brand" data-nav="inicio" aria-label="Cultura a Mano - Ir al inicio">
+        <span class="brand-badge" aria-hidden="true">CM</span>
+        <div class="brand-text">
+          <strong>Cultura a Mano</strong>
+          <span>Red Cultural de Lima</span>
+        </div>
+      </a>
+
+      <nav class="main-nav" aria-label="Navegación principal">
+        <button type="button" class="nav-link active" data-nav="inicio" aria-current="page">
+          Inicio
+        </button>
+        <button type="button" class="nav-link" data-nav="explorar">
+          Cartelera y Talleres
+        </button>
+        <button type="button" class="nav-link" data-nav="historial">
+          Mi Historial
+        </button>
+        <button type="button" class="nav-link" data-nav="perfil">
+          Perfil y Accesibilidad
+        </button>
+      </nav>
+
+      <div class="header-actions">
+        <button
+          type="button"
+          id="btn-notifications"
+          class="icon-btn"
+          aria-label="Centro de notificaciones"
+          aria-haspopup="dialog"
+          aria-expanded="false"
+        >
+          <span aria-hidden="true">🔔</span>
+          <span class="nav-label-desktop">Avisos</span>
+          <span id="notif-badge" class="badge-count" aria-live="polite">3</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Región de anuncios dinámicos para lectores de pantalla -->
+  <div id="live-announcer" class="sr-only" aria-live="polite" aria-atomic="true"></div>
+
+  <main id="main-content" tabindex="-1">
+    <!-- =========================================================
+         VISTA 1: INICIO
+         ========================================================= -->
+    <section id="view-inicio" class="view-section active" aria-labelledby="hero-title">
+      <!-- Hero Banner (30% Azul estructural + 10% Amarillo acento) -->
+      <div class="hero-section">
+        <div class="container hero-grid">
+          <div class="hero-content">
+            <span class="hero-pill">Red de Centros Culturales de Lima</span>
+            <h1 id="hero-title">Arte, formación y cultura al alcance de toda la ciudad</h1>
+            <p class="hero-description">
+              Consulta en un solo lugar las exposiciones, presentaciones y talleres de formación artística de nuestras sedes en Lima. Conoce requisitos previos, niveles, costos y cupos en tiempo real antes de asistir.
+            </p>
+            <div class="hero-cta-group">
+              <button type="button" class="btn btn-accent btn-lg" data-nav="explorar">
+                Explorar actividades y talleres
+              </button>
+              <button type="button" class="btn btn-outline-light btn-lg" data-nav="perfil">
+                Ajustar accesibilidad y contraste
+              </button>
+            </div>
+          </div>
+
+          <aside class="hero-status-card" aria-label="Resumen operativo de sedes">
+            <h2>Estado de la Red en Lima</h2>
+            <ul class="status-list">
+              <li>
+                <span class="status-dot active" aria-hidden="true"></span>
+                <div>
+                  <strong>6 Sedes Activas</strong>
+                  <span>Centro Histórico, Barranco, Miraflores, San Juan de Lurigancho, Los Olivos y Villa El Salvador</span>
+                </div>
+              </li>
+              <li>
+                <span class="status-dot warning" aria-hidden="true"></span>
+                <div>
+                  <strong>Programación Actualizada</strong>
+                  <span>Revisa los avisos operativos ante cambios de horario o aforo por sede</span>
+                </div>
+              </li>
+              <li>
+                <span class="status-dot info" aria-hidden="true"></span>
+                <div>
+                  <strong>Participación Flexible</strong>
+                  <span>Opciones gratuitas, de ingreso libre y talleres con inscripción previa</span>
+                </div>
+              </li>
+            </ul>
+          </aside>
+        </div>
+      </div>
+
+      <!-- Segmentos del Público Objetivo (Diseño Inclusivo y Claridad de Entrada) -->
+      <div class="container section-block">
+        <div class="section-header">
+          <h2>Encuentra experiencias según tu perfil</h2>
+          <p>Adaptamos la información para acompañarte sin imponer una única forma de participar.</p>
+        </div>
+
+        <div class="segments-grid">
+          <article class="segment-card">
+            <div class="segment-tag">Primeros pasos</div>
+            <h3>Principiantes en formación artística</h3>
+            <p>
+              Talleres introductorios sin requisitos previos. Conoce exactamente qué materiales necesitas y qué temas abordarás desde cero.
+            </p>
+            <button type="button" class="btn btn-primary" data-quick-filter="Principiante">
+              Ver talleres nivel Principiante
+            </button>
+          </article>
+
+          <article class="segment-card">
+            <div class="segment-tag">Especialización</div>
+            <h3>Avanzados en formación artística</h3>
+            <p>
+              Laboratorios de creación, clínicas de obra y seminarios técnicos. Verifica los conocimientos previos requeridos para cada sesión.
+            </p>
+            <button type="button" class="btn btn-primary" data-quick-filter="Avanzado">
+              Ver talleres nivel Avanzado
+            </button>
+          </article>
+
+          <article class="segment-card">
+            <div class="segment-tag">Acceso flexible</div>
+            <h3>Contextos de uso no favorables</h3>
+            <p>
+              Interfaz ligera, navegación por teclado, alto contraste, detalles sin descargas pesadas e información clara sobre costos y movilidad.
+            </p>
+            <button type="button" class="btn btn-secondary" data-nav="perfil">
+              Activar modo de alto contraste
+            </button>
+          </article>
+        </div>
+      </div>
+
+      <!-- Actividades Destacadas -->
+      <div class="container section-block">
+        <div class="section-header row-between">
+          <div>
+            <h2>Actividades destacadas de la semana</h2>
+            <p>Selección actualizada de exposiciones, presentaciones y formación en Lima.</p>
+          </div>
+          <button type="button" class="btn btn-outline-primary" data-nav="explorar">
+            Ver cartelera completa →
+          </button>
+        </div>
+        <div id="featured-activities-grid" class="cards-grid"></div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         VISTA 2: EXPLORAR CARTELERA, FILTROS Y DETALLE
+         ========================================================= -->
+    <section id="view-explorar" class="view-section" aria-labelledby="explorar-title" hidden>
+      <div class="container section-block">
+        <div class="section-header">
+          <h1 id="explorar-title">Cartelera Cultural y Formación Artística</h1>
+          <p>Filtra por sede, categoría, nivel de formación o modalidad de ingreso. Haz clic en cualquier actividad para ver su temario y requisitos.</p>
+        </div>
+
+        <!-- Barra de Filtros -->
+        <form id="filter-form" class="filters-panel" aria-label="Filtros de actividades">
+          <div class="filters-grid">
+            <div class="form-group">
+              <label for="filter-search">Buscar actividad o tema</label>
+              <input
+                type="search"
+                id="filter-search"
+                placeholder="Ej. Cerámica, teatro, fotografía, grabado..."
+              />
+            </div>
+
+            <div class="form-group">
+              <label for="filter-sede">Sede en Lima</label>
+              <select id="filter-sede">
+                <option value="todas">Todas las sedes</option>
+                <option value="Centro Histórico">CC Centro Histórico</option>
+                <option value="Barranco">CC Barranco</option>
+                <option value="Miraflores">CC Miraflores</option>
+                <option value="San Juan de Lurigancho">CC San Juan de Lurigancho</option>
+                <option value="Los Olivos">CC Los Olivos</option>
+                <option value="Villa El Salvador">CC Villa El Salvador</option>
+              </select>
+            </div>
+
+            <div class="form-group">
+              <label for="filter-tipo">Tipo de experiencia</label>
+              <select id="filter-tipo">
+                <option value="todos">Todos los tipos</option>
+                <option value="Formación Artística">Formación Artística</option>
+                <option value="Exposición">Exposición</option>
+                <option value="Presentación">Presentación Escénica</option>
+              </select>
+            </div>
+
+            <div class="form-group">
+              <label for="filter-costo">Costo de ingreso</label>
+              <select id="filter-costo">
+                <option value="todos">Todos los costos</option>
+                <option value="Gratuita">Gratuita</option>
+                <option value="Con costo">Con costo</option>
+              </select>
+            </div>
+          </div>
+
+          <!-- Filtro específico por Etiquetas de Niveles de Formación Artística -->
+          <div class="level-filter-bar" role="group" aria-labelledby="level-filter-label">
+            <span id="level-filter-label" class="filter-group-title">Nivel de formación artística:</span>
+            <div class="chips-container" id="level-chips">
+              <button type="button" class="chip active" data-level="todos" aria-pressed="true">
+                Todos los niveles
+              </button>
+              <button type="button" class="chip" data-level="Principiante" aria-pressed="false">
+                Principiante
+              </button>
+              <button type="button" class="chip" data-level="Intermedio" aria-pressed="false">
+                Intermedio
+              </button>
+              <button type="button" class="chip" data-level="Avanzado" aria-pressed="false">
+                Avanzado
+              </button>
+              <button type="button" class="chip" data-level="Público General" aria-pressed="false">
+                Público General (Sin nivel)
+              </button>
+            </div>
+          </div>
+
+          <div class="filters-footer">
+            <span id="results-counter" class="results-count" aria-live="polite">Mostrando actividades</span>
+            <button type="button" id="btn-reset-filters" class="btn btn-text">
+              Limpiar todos los filtros
+            </button>
+          </div>
+        </form>
+
+        <!-- Listado de Actividades -->
+        <div id="activities-list-grid" class="cards-grid"></div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         VISTA 3: CONFIRMACIÓN DE PARTICIPACIÓN / INSCRIPCIÓN
+         ========================================================= -->
+    <section id="view-confirmacion" class="view-section" aria-labelledby="confirm-title" hidden>
+      <div class="container section-block narrow-container">
+        <div class="section-header">
+          <button type="button" class="btn btn-text back-link" data-nav="explorar">
+            ← Volver a la cartelera
+          </button>
+          <h1 id="confirm-title">Resumen y Confirmación de Participación</h1>
+          <p>Verifica los horarios, condiciones de ingreso y requisitos previos antes de registrar tu solicitud.</p>
+        </div>
+
+        <div id="confirmation-summary-box" class="summary-card">
+          <!-- Contenido inyectado dinámicamente -->
+        </div>
+
+        <form id="participation-form" class="participation-form-card">
+          <h2>Datos para tu participación</h2>
+          <p class="form-helper">
+            Si la sede realiza cambios operativos en el horario o aforo, te enviaremos un aviso a tu Centro de Notificaciones.
+          </p>
+
+          <div class="form-row-2">
+            <div class="form-group">
+              <label for="user-fullname">Nombre completo *</label>
+              <input type="text" id="user-fullname" required value="Valeria Mendoza Quispe" />
+            </div>
+            <div class="form-group">
+              <label for="user-contact">Teléfono o correo de contacto *</label>
+              <input type="text" id="user-contact" required value="valeria.mendoza@correo.pe" />
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label for="user-accessibility-note">Requerimiento de accesibilidad o apoyo en sede (opcional)</label>
+            <select id="user-accessibility-note">
+              <option value="Ninguno">Ninguno requerido</option>
+              <option value="Acceso sin escaleras / rampa">Acceso sin escaleras / rampa</option>
+              <option value="Ubicación preferente delantera">Ubicación preferente delantera (visual/auditiva)</option>
+              <option value="Material impreso en letra grande">Material impreso en letra grande</option>
+            </select>
+          </div>
+
+          <div class="checkbox-group">
+            <input type="checkbox" id="accept-conditions" required />
+            <label for="accept-conditions">
+              He leído las condiciones de ingreso, requisitos previos y entiendo que la sede puede actualizar horarios por motivos operativos.
+            </label>
+          </div>
+
+          <div class="confirm-actions">
+            <button type="button" id="btn-cancel-registration" class="btn btn-outline-primary">
+              Cancelar y volver
+            </button>
+            <button type="submit" class="btn btn-accent btn-lg">
+              Confirmar participación
+            </button>
+          </div>
+        </form>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         VISTA 4: MI HISTORIAL DE ACTIVIDADES ASISTIDAS Y SOLICITADAS
+         ========================================================= -->
+    <section id="view-historial" class="view-section" aria-labelledby="historial-title" hidden>
+      <div class="container section-block">
+        <div class="section-header">
+          <h1 id="historial-title">Mi Trayectoria Cultural</h1>
+          <p>Consulta tus solicitudes activas y el registro de las actividades a las que ya has asistido en la red.</p>
+        </div>
+
+        <!-- Solicitudes Activas / Próximas -->
+        <div class="history-block">
+          <h2>Próximas participaciones solicitadas</h2>
+          <div id="upcoming-registrations-list" class="history-list"></div>
+        </div>
+
+        <hr class="section-divider" />
+
+        <!-- Actividades a las que YA HA ASISTIDO el usuario -->
+        <div class="history-block">
+          <div class="row-between">
+            <div>
+              <h2>Actividades a las que ya has asistido</h2>
+              <p class="subtext">Este historial te ayuda a validar conocimientos previos para talleres de nivel Intermedio o Avanzado.</p>
+            </div>
+            <span id="attended-count-badge" class="pill-info">0 completadas</span>
+          </div>
+          <div id="attended-activities-list" class="history-list"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         VISTA 5: PERFIL Y ACCESIBILIDAD
+         ========================================================= -->
+    <section id="view-perfil" class="view-section" aria-labelledby="perfil-title" hidden>
+      <div class="container section-block narrow-container">
+        <div class="section-header">
+          <h1 id="perfil-title">Perfil y Preferencias de Accesibilidad</h1>
+          <p>Personaliza la visualización de Cultura a Mano para adaptarla a tu entorno, dispositivo o necesidades visuales.</p>
+        </div>
+
+        <!-- Opción para aumentar el contraste de los textos de la plataforma -->
+        <div class="profile-card highlight-accessibility">
+          <div class="profile-card-header">
+            <div>
+              <h2>Accesibilidad Visual y Contextos No Favorables</h2>
+              <p>Mejora la legibilidad de textos, bordes y controles en pantallas con reflejo solar, baja luminosidad o fatiga visual.</p>
+            </div>
+          </div>
+
+          <div class="setting-row">
+            <div class="setting-info">
+              <strong id="contrast-setting-label">Aumentar contraste de los textos de la plataforma</strong>
+              <span>Aplica contraste reforzado (WCAG AAA), tipografía más nítida y bordes definidos en toda la interfaz.</span>
+            </div>
+            <label class="switch" aria-labelledby="contrast-setting-label">
+              <input type="checkbox" id="toggle-high-contrast" />
+              <span class="slider"></span>
+            </label>
+          </div>
+
+          <div class="setting-row">
+            <div class="setting-info">
+              <strong id="large-text-label">Aumentar tamaño base de lectura</strong>
+              <span>Incrementa el tamaño de fuente general para una lectura más descansada.</span>
+            </div>
+            <label class="switch" aria-labelledby="large-text-label">
+              <input type="checkbox" id="toggle-large-text" />
+              <span class="slider"></span>
+            </label>
+          </div>
+        </div>
+
+        <!-- Datos del Participante -->
+        <div class="profile-card">
+          <h2>Información del Participante</h2>
+          <div class="profile-details-grid">
+            <div>
+              <span class="detail-label">Nombre registrado</span>
+              <p class="detail-value">Valeria Mendoza Quispe</p>
+            </div>
+            <div>
+              <span class="detail-label">Distrito frecuente</span>
+              <p class="detail-value">Barranco / Centro Histórico, Lima</p>
+            </div>
+            <div>
+              <span class="detail-label">Perfil de formación</span>
+              <p class="detail-value">En transición de Principiante a Intermedio</p>
+            </div>
+            <div>
+              <span class="detail-label">Sedes favoritas</span>
+              <p class="detail-value">CC Barranco, CC Centro Histórico</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- =========================================================
+       MODAL: DETALLE DE ACTIVIDAD (Requisitos previos y Temas específicos)
+       ========================================================= -->
+  <div
+    id="activity-detail-modal"
+    class="modal-backdrop"
+    role="dialog"
+    aria-modal="true"
+    aria-labelledby="modal-activity-title"
+    hidden
+  >
+    <div class="modal-dialog">
+      <div class="modal-header">
+        <div>
+          <span id="modal-activity-badges" class="modal-badges"></span>
+          <h2 id="modal-activity-title">Título de actividad</h2>
+        </div>
+        <button type="button" id="btn-close-modal" class="close-modal-btn" aria-label="Cerrar detalle de actividad">
+          ✕
+        </button>
+      </div>
+
+      <div id="modal-activity-body" class="modal-body">
+        <!-- Inyectado por JS -->
+      </div>
+
+      <div class="modal-footer">
+        <button type="button" id="btn-modal-secondary" class="btn btn-outline-primary">
+          Cerrar
+        </button>
+        <button type="button" id="btn-modal-participate" class="btn btn-accent">
+          Solicitar participación
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- =========================================================
+       PANEL DESLIZABLE: CENTRO DE NOTIFICACIONES
+       ========================================================= -->
+  <aside
+    id="notifications-drawer"
+    class="drawer-backdrop"
+    role="dialog"
+    aria-modal="true"
+    aria-labelledby="drawer-notif-title"
+    hidden
+  >
+    <div class="drawer-panel">
+      <div class="drawer-header">
+        <div>
+          <h2 id="drawer-notif-title">Centro de Notificaciones</h2>
+          <p>Avisos sobre actividades donde solicitaste participación</p>
+        </div>
+        <button type="button" id="btn-close-drawer" class="close-modal-btn" aria-label="Cerrar centro de notificaciones">
+          ✕
+        </button>
+      </div>
+
+      <div class="drawer-toolbar">
+        <button type="button" id="btn-mark-all-read" class="btn btn-text">
+          Marcar todas como leídas
+        </button>
+      </div>
+
+      <div id="notifications-list" class="notifications-list">
+        <!-- Inyectado por JS -->
+      </div>
+    </div>
+  </aside>
+
+  <!-- Pie de Página -->
+  <footer class="site-footer" role="contentinfo">
+    <div class="container footer-inner">
+      <div>
+        <strong>Cultura a Mano — Lima, Perú</strong>
+        <p>Red integrada de centros culturales municipales y comunitarios. Información accesible, transparente y centralizada.</p>
+      </div>
+      <div class="footer-links">
+        <button type="button" class="btn-link-footer" data-nav="inicio">Inicio</button>
+        <button type="button" class="btn-link-footer" data-nav="explorar">Cartelera</button>
+        <button type="button" class="btn-link-footer" data-nav="historial">Mi Historial</button>
+        <button type="button" class="btn-link-footer" data-nav="perfil">Accesibilidad</button>
+      </div>
+    </div>
+  </footer>
+
+  <script src="./app.js"></script>
+</body>
+</html>
